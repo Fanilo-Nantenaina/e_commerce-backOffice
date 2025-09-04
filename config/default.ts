@@ -1,6 +1,6 @@
 export default {
     server: {
-        port: 3000,
+        port: 8000,
         saltWorkFactor: 10
     },
     database: {
