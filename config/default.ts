@@ -20,6 +20,11 @@ const config = {
     JWT: {
         accessTokenTtl: '15m',
         refreshTokenTtl: '7d'
+    },
+    GOOGLE_CREDENTIALS: {
+        CLIENT_ID: '918576881111-ddhfvbld2lvfkv547m8t6l5sefuo1pfb.apps.googleusercontent.com',
+        CLIENT_SECRET: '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',
+        REDIRECT_URI: 'http://localhost:8000/api/sessions/oauth/google'
     }
 };
 
