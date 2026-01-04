@@ -27,6 +27,8 @@
         "REDIRECT_URI_LOGIN": "http://localhost:8000/api/sessions/oauth/google"
     },
     "stripe": {
-        "secretKey": "MA_CLE_SECRETE_STRIPE"
+        "secretKey": "sk_test_...",
+        "webhookSecret": "whsec_...",
+        "publishableKey": "pk_test_..."
     }
 }
