@@ -1,0 +1,25 @@
+
+services:
+  server:
+    container_name: server
+    restart: unless-stopped
+    environment:
+      DB_HOST: mongo
+    depends_on:
+      - mongo
+    build:
+      context: ./
+    ports:
+      - 8000:8000
+
+  mongo:
+    image: mongo:6.0
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo-data:/data/db
+
+volumes:
+  mongo-data:
+
+
